@@ -18,7 +18,7 @@ S.NO | PRODUCT NAME | QUANTITY | PRICE OF THE PRODUCT
 10 | Foam sheets | -- | --
 11 | Speaker | 1 | 200
 12 | Acrylic sheets for 3d printed parts | -- | --
-
+   |  TOTAL AMOUNT                       |    | 3492
 </div></b><!--EndFragment-->
 </body>
 </html>
